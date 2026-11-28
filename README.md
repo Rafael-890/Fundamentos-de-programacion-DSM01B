@@ -1,1 +1,4 @@
-# Fundamentos-de-programacion-DSM01B
+calificacion = 9
+
+if calificacion >= 9
+  print
